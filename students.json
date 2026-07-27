@@ -1,0 +1,16 @@
+[
+    {
+        "name": "John Doe",
+        "roll_no": "101",
+        "subjects": [
+            "Math",
+            "Science",
+            "English"
+        ],
+        "marks": [
+            85.0,
+            90.0,
+            78.0
+        ]
+    }
+]

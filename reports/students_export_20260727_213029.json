@@ -1,0 +1,21 @@
+[
+    {
+        "name": "John Doe",
+        "roll_no": "101",
+        "section": "N/A",
+        "subjects": [
+            "Math",
+            "Science",
+            "English"
+        ],
+        "marks": [
+            85.0,
+            90.0,
+            78.0
+        ],
+        "total": 253.0,
+        "percentage": 84.33,
+        "grade": "A",
+        "cgpa": 3.7
+    }
+]
