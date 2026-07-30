@@ -1,41 +1,242 @@
 [
     {
-        "name": "ram",
-        "roll_number": "123",
-        "class_name": "12",
-        "section": "D",
-        "subjects": [
-            "s1",
-            "s2",
-            "s3",
-            "s4",
-            "s5",
-            "s6",
-            "s7"
-        ],
+        "name": "Asha Khan",
+        "roll_number": "R101",
+        "class_name": "10-A",
+        "section": "B",
+        "subjects": ["Mathematics", "Science", "English"],
         "marks": {
-            "s1": 100.0,
-            "s2": 100.0,
-            "s3": 35.0,
-            "s4": 48.0,
-            "s5": 98.0,
-            "s6": 100.0,
-            "s7": 68.0
+            "Mathematics": 95.0,
+            "Science": 88.0,
+            "English": 91.0
         },
         "grades": {
-            "s1": "A+",
-            "s2": "A+",
-            "s3": "F",
-            "s4": "F",
-            "s5": "A+",
-            "s6": "A+",
-            "s7": "C"
+            "Mathematics": "A+",
+            "Science": "A",
+            "English": "A+"
         },
-        "total_marks": 549.0,
-        "average": 78.43,
-        "percentage": 78.43,
+        "total_marks": 274.0,
+        "average": 91.33,
+        "percentage": 91.33,
+        "overall_grade": "A+",
+        "cgpa": 3.65,
+        "date_added": "2026-07-30 21:30:00"
+    },
+    {
+        "name": "Rahul Verma",
+        "roll_number": "R102",
+        "class_name": "10-A",
+        "section": "A",
+        "subjects": ["Mathematics", "Science", "Computer Science"],
+        "marks": {
+            "Mathematics": 76.0,
+            "Science": 69.0,
+            "Computer Science": 84.0
+        },
+        "grades": {
+            "Mathematics": "B",
+            "Science": "C",
+            "Computer Science": "A"
+        },
+        "total_marks": 229.0,
+        "average": 76.33,
+        "percentage": 76.33,
         "overall_grade": "B",
-        "cgpa": 3.14,
-        "date_added": "2026-07-30 21:17:37"
+        "cgpa": 3.05,
+        "date_added": "2026-07-30 21:30:00"
+    },
+    {
+        "name": "Priya Nair",
+        "roll_number": "R103",
+        "class_name": "10-B",
+        "section": "C",
+        "subjects": ["English", "Social Studies", "Mathematics"],
+        "marks": {
+            "English": 82.0,
+            "Social Studies": 74.0,
+            "Mathematics": 67.0
+        },
+        "grades": {
+            "English": "A",
+            "Social Studies": "B",
+            "Mathematics": "C"
+        },
+        "total_marks": 223.0,
+        "average": 74.33,
+        "percentage": 74.33,
+        "overall_grade": "B",
+        "cgpa": 2.97,
+        "date_added": "2026-07-30 21:30:00"
+    },
+    {
+        "name": "Imran Ali",
+        "roll_number": "R104",
+        "class_name": "11-A",
+        "section": "B",
+        "subjects": ["Physics", "Chemistry", "Biology", "Mathematics"],
+        "marks": {
+            "Physics": 68.0,
+            "Chemistry": 72.0,
+            "Biology": 61.0,
+            "Mathematics": 79.0
+        },
+        "grades": {
+            "Physics": "C",
+            "Chemistry": "B",
+            "Biology": "C",
+            "Mathematics": "B"
+        },
+        "total_marks": 280.0,
+        "average": 70.0,
+        "percentage": 70.0,
+        "overall_grade": "B",
+        "cgpa": 2.8,
+        "date_added": "2026-07-30 21:30:00"
+    },
+    {
+        "name": "Sneha Patel",
+        "roll_number": "R105",
+        "class_name": "11-B",
+        "section": "A",
+        "subjects": ["English", "Computer Science", "Mathematics"],
+        "marks": {
+            "English": 88.0,
+            "Computer Science": 93.0,
+            "Mathematics": 80.0
+        },
+        "grades": {
+            "English": "A",
+            "Computer Science": "A+",
+            "Mathematics": "A"
+        },
+        "total_marks": 261.0,
+        "average": 87.0,
+        "percentage": 87.0,
+        "overall_grade": "A",
+        "cgpa": 3.48,
+        "date_added": "2026-07-30 21:30:00"
+    },
+    {
+        "name": "Arjun Singh",
+        "roll_number": "R106",
+        "class_name": "12-A",
+        "section": "D",
+        "subjects": ["Accountancy", "Business Studies", "Economics"],
+        "marks": {
+            "Accountancy": 58.0,
+            "Business Studies": 64.0,
+            "Economics": 71.0
+        },
+        "grades": {
+            "Accountancy": "D",
+            "Business Studies": "C",
+            "Economics": "B"
+        },
+        "total_marks": 193.0,
+        "average": 64.33,
+        "percentage": 64.33,
+        "overall_grade": "C",
+        "cgpa": 2.57,
+        "date_added": "2026-07-30 21:30:00"
+    },
+    {
+        "name": "Fatima Noor",
+        "roll_number": "R107",
+        "class_name": "12-B",
+        "section": "C",
+        "subjects": ["English", "Urdu", "Arabic", "History"],
+        "marks": {
+            "English": 84.0,
+            "Urdu": 90.0,
+            "Arabic": 77.0,
+            "History": 68.0
+        },
+        "grades": {
+            "English": "A",
+            "Urdu": "A+",
+            "Arabic": "B",
+            "History": "C"
+        },
+        "total_marks": 319.0,
+        "average": 79.75,
+        "percentage": 79.75,
+        "overall_grade": "B",
+        "cgpa": 3.19,
+        "date_added": "2026-07-30 21:30:00"
+    },
+    {
+        "name": "Manoj Das",
+        "roll_number": "R108",
+        "class_name": "10-C",
+        "section": "B",
+        "subjects": ["Hindi", "English", "Mathematics", "Science"],
+        "marks": {
+            "Hindi": 66.0,
+            "English": 59.0,
+            "Mathematics": 73.0,
+            "Science": 81.0
+        },
+        "grades": {
+            "Hindi": "C",
+            "English": "F",
+            "Mathematics": "B",
+            "Science": "A"
+        },
+        "total_marks": 279.0,
+        "average": 69.75,
+        "percentage": 69.75,
+        "overall_grade": "C",
+        "cgpa": 2.79,
+        "date_added": "2026-07-30 21:30:00"
+    },
+    {
+        "name": "Kavya Reddy",
+        "roll_number": "R109",
+        "class_name": "11-C",
+        "section": "A",
+        "subjects": ["Biology", "Chemistry", "Physics", "English"],
+        "marks": {
+            "Biology": 92.0,
+            "Chemistry": 89.0,
+            "Physics": 94.0,
+            "English": 86.0
+        },
+        "grades": {
+            "Biology": "A+",
+            "Chemistry": "A",
+            "Physics": "A+",
+            "English": "A"
+        },
+        "total_marks": 361.0,
+        "average": 90.25,
+        "percentage": 90.25,
+        "overall_grade": "A+",
+        "cgpa": 3.61,
+        "date_added": "2026-07-30 21:30:00"
+    },
+    {
+        "name": "Nikhil Bose",
+        "roll_number": "R110",
+        "class_name": "12-D",
+        "section": "B",
+        "subjects": ["Computer Science", "Mathematics", "Statistics", "Economics"],
+        "marks": {
+            "Computer Science": 78.0,
+            "Mathematics": 85.0,
+            "Statistics": 91.0,
+            "Economics": 74.0
+        },
+        "grades": {
+            "Computer Science": "B",
+            "Mathematics": "A",
+            "Statistics": "A+",
+            "Economics": "B"
+        },
+        "total_marks": 328.0,
+        "average": 82.0,
+        "percentage": 82.0,
+        "overall_grade": "A",
+        "cgpa": 3.28,
+        "date_added": "2026-07-30 21:30:00"
     }
 ]
